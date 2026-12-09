@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ข้อตกลงการใช้บริการ / Terms of Service – PAE Tube Ice | PATKOL ICE SOLUTIONS</title>
+<meta name="description" content="ข้อตกลงการใช้บริการ / Terms of Service (PAE Tube Ice) – บริษัท พัฒน์กล ไอซ์ โซลูชั่นส์ จำกัด">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b2a4a; --navy-2:#123d68; --blue:#0a6ebd; --blue-dark:#08548f;
+    --ice:#eef6fc; --ice-line:#d3e6f5; --ink:#17232f; --muted:#5f6f7e;
+    --line:#e3eaf0; --bg:#f4f7fa; --card:#fff; --r-lg:18px; --r-md:12px;
+    --shadow:0 1px 2px rgba(11,42,74,.04),0 8px 24px rgba(11,42,74,.06);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"IBM Plex Sans Thai",-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans Thai",Tahoma,sans-serif;
+    font-size:16px;line-height:1.8}
+  html[lang="th"] [data-lang="en"],
+  html[lang="en"] [data-lang="th"]{display:none!important}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{color:var(--blue-dark);text-decoration:underline}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+
+  /* header */
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding-bottom:88px}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+  .brand{font-weight:600;font-size:14px;letter-spacing:.06em;opacity:.9}
+  nav.links{display:flex;gap:4px;flex-wrap:wrap;padding:3px;border-radius:999px;background:rgba(255,255,255,.1)}
+  nav.links a{color:#dbeaf7;font-size:14px;padding:5px 14px;border-radius:999px;line-height:1.5}
+  nav.links a:hover{text-decoration:none;background:rgba(255,255,255,.12);color:#fff}
+  nav.links a[aria-current="page"]{background:#fff;color:var(--navy);font-weight:600}
+  nav.links .s{display:none}
+  .right{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .langs{display:flex;padding:3px;border-radius:999px;background:rgba(255,255,255,.12)}
+  .langs button{background:transparent;color:#fff;border:0;border-radius:999px;padding:5px 14px;font:inherit;font-size:14px;line-height:1.5;cursor:pointer;min-width:52px}
+  .langs button[aria-pressed="true"]{background:#fff;color:var(--navy);font-weight:600}
+  .hero-body{padding-top:40px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;color:#a9d0ef;
+    background:rgba(255,255,255,.08);padding:4px 12px;border-radius:999px;margin-bottom:16px}
+  .hero h1{margin:0 0 6px;font-size:clamp(30px,5.5vw,42px);line-height:1.2;font-weight:700}
+  .hero .eff{margin:14px 0 0;color:#cfe3f4;font-size:15px}
+  .hero .eff strong{color:#fff;font-weight:600}
+
+  /* layout */
+  main{margin-top:-56px;padding-bottom:56px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);
+    padding:36px 40px;margin-bottom:28px}
+
+  /* TOC */
+  .toc h2{margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--muted)}
+  .toc ol{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
+  .toc li{break-inside:avoid;margin:0 0 6px}
+  .toc a{display:flex;gap:10px;color:var(--ink);padding:4px 0;line-height:1.5}
+  .toc a span{color:var(--blue);font-weight:600;min-width:22px}
+  .toc a:hover{color:var(--blue);text-decoration:none}
+
+  /* document */
+  .doc p{margin:0 0 14px}
+  .doc h2{display:flex;align-items:baseline;gap:12px;margin:40px 0 16px;padding-top:28px;border-top:1px solid var(--line);
+    font-size:21px;line-height:1.4;color:var(--navy);scroll-margin-top:20px}
+  .doc h2.intro-h{border-top:0;padding-top:0;margin-top:0;display:block}
+  .doc .hn{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;padding:0 8px;
+    border-radius:10px;background:var(--ice);color:var(--blue);font-size:16px;font-weight:700}
+  .doc strong{font-weight:600;color:#0f1c28}
+  .doc u{text-decoration:none}
+
+  .doc p.clause{position:relative;padding-left:52px}
+  .doc .cn{position:absolute;left:0;top:0;font-weight:700;color:var(--blue)}
+  .doc p.sub{position:relative;padding-left:88px}
+  .doc .sn{position:absolute;left:52px;top:0;color:var(--muted);font-weight:600}
+
+  .doc ol,.doc ul{margin:0 0 18px;padding-left:28px}
+  .doc li{margin:0 0 10px;padding-left:4px}
+  .doc li p{margin:0}
+  .doc ol{padding-left:52px}
+
+  .table-wrap{overflow-x:auto;margin:8px 0 22px;border:1px solid var(--line);border-radius:var(--r-md)}
+  .doc table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;min-width:560px}
+  .doc th{background:var(--ice);color:var(--navy);text-align:left;font-weight:600;padding:12px 16px;border-bottom:1px solid var(--ice-line)}
+  .doc td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
+  .doc tr:first-child td{border-top:0}
+  .doc a{overflow-wrap:anywhere}
+
+  .note{background:#fff8e6;border:1px solid #f1dfae;border-radius:var(--r-md);padding:12px 16px;font-size:14px;color:#6b5418;margin:0 0 24px!important}
+  .contact-box{margin-top:16px;background:var(--ice);border:1px solid var(--ice-line);border-radius:var(--r-md);padding:20px 24px}
+  .contact-box p{margin:0 0 6px}
+  .contact-box p:last-child{margin:0}
+
+  .top-link{display:inline-block;margin-top:8px;font-size:14px;font-weight:600}
+
+  footer{padding:8px 0 48px;color:var(--muted);font-size:14px;text-align:center}
+  footer p{margin:4px 0}
+  footer a{color:var(--muted);text-decoration:underline}
+
+  @media (max-width:640px){
+    .wrap{padding:0 16px}
+    .hero{padding-bottom:76px}
+    .hero-body{padding-top:24px}
+    .card{padding:24px 20px;margin-bottom:20px}
+    .toc ol{columns:1}
+    .doc h2{font-size:19px;margin-top:32px;padding-top:24px}
+    .doc p.clause{padding-left:42px}
+    .doc p.sub{padding-left:72px}
+    .doc .sn{left:42px}
+    .doc ol{padding-left:42px}
+    nav.links{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+    nav.links a{padding:6px 4px;font-size:13px;text-align:center;white-space:nowrap}
+    nav.links .l{display:none}
+    nav.links .s{display:inline}
+  }
+  @media print{
+    .hero{background:none;color:#000;padding-bottom:0}
+    nav.links,.toc,.top-link{display:none}
+    main{margin-top:0}
+    .card{box-shadow:none;border:0;padding:0}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <div class="brand">PATKOL ICE SOLUTIONS</div>
+      <div class="right">
+        <div class="langs" role="group" aria-label="Language">
+          <button type="button" data-set="th" aria-pressed="true">ไทย</button>
+          <button type="button" data-set="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+    <div class="hero-body">
+      <span class="eyebrow">PAE Tube Ice · <span data-lang="th">แอปพลิเคชัน PAE</span><span data-lang="en">PAE Application</span></span>
+      <h1><span data-lang="th">ข้อตกลงการใช้บริการ</span><span data-lang="en">Terms of Service</span></h1>
+      <p class="eff" data-lang="th"><strong>วันที่มีผลบังคับใช้:</strong> 8 ธันวาคม 2569</p>
+      <p class="eff" data-lang="en"><strong>Effective Date:</strong> 8 December 2026</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card toc" aria-label="Contents">
+    <h2><span data-lang="th">สารบัญ</span><span data-lang="en">CONTENTS</span></h2>
+    <ol data-lang="th">
+<li><a href="#th-s1"><span>1.</span>นิยามของข้อกำหนด</a></li>
+<li><a href="#th-s2"><span>2.</span>บริการ</a></li>
+<li><a href="#th-s3"><span>3.</span>ขอบเขตของบริการ</a></li>
+<li><a href="#th-s4"><span>4.</span>มาตรฐานการใช้งาน</a></li>
+<li><a href="#th-s5"><span>5.</span>นโยบายความเป็นส่วนตัว</a></li>
+<li><a href="#th-s6"><span>6.</span>ข้อยกเว้นและความรับผิดชอบ</a></li>
+<li><a href="#th-s7"><span>7.</span>การสิ้นสุดข้อตกลง</a></li>
+<li><a href="#th-s8"><span>8.</span>กฎหมายที่บังคับใช้</a></li>
+<li><a href="#th-s9"><span>9.</span>ข้อกำหนดทั่วไป</a></li>
+<li><a href="#th-s10"><span>10.</span>ติดต่อเรา</a></li>
+    </ol>
+    <ol data-lang="en">
+<li><a href="#en-s1"><span>1.</span>Definitions</a></li>
+<li><a href="#en-s2"><span>2.</span>Service</a></li>
+<li><a href="#en-s3"><span>3.</span>Scope of Service</a></li>
+<li><a href="#en-s4"><span>4.</span>Standards of Use</a></li>
+<li><a href="#en-s5"><span>5.</span>Privacy Policy</a></li>
+<li><a href="#en-s6"><span>6.</span>Exclusions and Liability</a></li>
+<li><a href="#en-s7"><span>7.</span>Termination</a></li>
+<li><a href="#en-s8"><span>8.</span>Governing Law</a></li>
+<li><a href="#en-s9"><span>9.</span>General Provisions</a></li>
+<li><a href="#en-s10"><span>10.</span>Contact Us</a></li>
+    </ol>
+  </section>
+
+  <article class="card doc" lang="th" data-lang="th">
+<h2 class="intro-h">ยินดีต้อนรับสู่แอปพลิเคชัน PAE</h2>
+<p>กรุณาอ่านข้อตกลงนี้อย่างละเอียดเพื่อให้ท่านเข้าใจสิทธิและเงื่อนไขในการใช้บริการ
+โดยเฉพาะข้อกำหนดที่เกี่ยวกับข้อจำกัดและข้อยกเว้นต่างๆ ซึ่งจะแสดงเป็น
+<strong>ตัวหนา</strong> เพื่อความสะดวกในการอ่าน หากมีข้อสงสัยประการใด
+โปรดติดต่อบริษัทตามช่องทางที่ระบุไว้ในข้อ 10</p>
+<p>การใช้บริการแอปพลิเคชัน PAE จำเป็นต้องอ่านและยอมรับข้อกำหนดของข้อตกลงนี้
+รวมถึงข้อตกลงและกฎระเบียบอื่นๆ ที่เกี่ยวข้องก่อน
+เมื่อท่านติ๊กช่องยอมรับข้อกำหนดในหน้าเข้าสู่ระบบ หรือเริ่มใช้งานแอปพลิเคชัน PAE
+ไม่ว่าในรูปแบบใด จะถือว่าท่านได้อ่านและยอมรับข้อกำหนดทั้งหมดแล้ว <strong>ทั้งนี้
+หากมีการละเมิดข้อตกลง บริษัทขอสงวนสิทธิในการจำกัด ระงับ หรือยุติการให้บริการ
+รวมถึงดำเนินการตรวจสอบตามความเหมาะสม</strong></p>
+<p>ข้อตกลงฉบับนี้มีผลระหว่างท่านและ บริษัท พัฒน์กล ไอซ์ โซลูชั่นส์ จำกัด
+โดยให้อ่านประกอบกับนโยบายความเป็นส่วนตัวของแอปพลิเคชัน PAE ซึ่งเป็นเอกสารแยกต่างหาก
+และท่านสามารถเปิดอ่านได้ทุกเมื่อผ่านหน้าเข้าสู่ระบบ หรือเมนู “บัญชีผู้ใช้งาน”
+ภายในแอปพลิเคชัน หากมีการปรับปรุงหรือเปลี่ยนแปลงข้อตกลง
+บริษัทจะประกาศการเปลี่ยนแปลงดังกล่าวผ่านช่องทางที่เหมาะสม เช่น ภายในแอปพลิเคชัน PAE
+หรือเว็บไซต์ของบริษัท และถือว่าการประกาศดังกล่าวเป็นการแจ้งให้ทราบอย่างเพียงพอแล้ว
+ข้อตกลงที่ปรับปรุงแล้วจะมีผลบังคับใช้นับจากวันที่ระบุในประกาศ ทั้งนี้
+สำหรับการเปลี่ยนแปลงที่เป็นสาระสำคัญ บริษัทจะแจ้งให้ทราบล่วงหน้าตามสมควร
+การใช้งานต่อหลังจากข้อตกลงที่ปรับปรุงแล้วมีผลบังคับใช้จะถือว่าท่านยอมรับข้อกำหนดที่เปลี่ยนแปลง</p>
+<h2 id="th-s1"><span class="hn">1</span>นิยามของข้อกำหนด</h2>
+<p class="clause"><span class="cn">1.1</span><strong>บริษัท</strong> หมายถึง บริษัท พัฒน์กล ไอซ์
+โซลูชั่นส์ จำกัด</p>
+<p class="clause"><span class="cn">1.2</span><strong>แอปพลิเคชัน PAE</strong> หมายถึง ปรากฏในชื่อ
+“PAE Tube Ice” บนร้านค้าแอปพลิเคชัน ที่พัฒนาโดยบริษัท ซึ่งดาวน์โหลดจาก App Store หรือ
+Google Play และติดตั้งใช้งานบนอุปกรณ์พกพาที่ใช้ระบบปฏิบัติการ iOS หรือ Android
+ในเวอร์ชันขั้นต่ำที่บริษัทรองรับ</p>
+<p class="clause"><span class="cn">1.3</span><strong>ท่าน</strong> หรือ <strong>ผู้ใช้บริการ</strong> หมายถึง
+บุคคลที่ได้รับบัญชีผู้ใช้หรือใช้งานแอปพลิเคชัน PAE</p>
+<p class="clause"><span class="cn">1.4</span><strong>บริการ</strong> หมายถึง บริการที่จัดหาให้ท่านโดย บริษัท
+ท่านสามารถใช้บริการดังกล่าวได้บนอุปกรณ์พกพาด้วยแอปพลิเคชัน PAE
+รวมถึงหน้าเว็บของบริการ</p>
+<p class="clause"><span class="cn">1.5</span><strong>ข้อมูลเครื่องจักร</strong> หมายถึง
+ข้อมูลทางเทคนิคที่ได้รับจากเครื่องทำน้ำแข็งหรือเครื่องจักรที่เชื่อมต่อกับบริการ เช่น
+สถานะและขั้นตอนการทำงาน เวลาที่น้ำแข็งตก รอบการผลิต เวลาผลิตเฉลี่ย
+น้ำหนักน้ำแข็งโดยประมาณ ชั่วโมงการทำงานสะสม ข้อมูลการใช้พลังงานไฟฟ้า ค่าอุณหภูมิ ความดัน
+กระแสไฟฟ้า และบันทึกการแจ้งเตือน</p>
+<p class="clause"><span class="cn">1.6</span><strong>ผู้ดูแลระบบ</strong> หมายถึง ผู้ดูแลระบบของบริษัท
+(หรือผู้ที่บริษัทมอบหมาย) ซึ่งมีหน้าที่สร้างและจัดการบัญชีผู้ใช้ รีเซ็ตรหัสผ่าน
+และกำหนดสิทธิ์การเข้าถึงข้อมูลโรงน้ำแข็งและเครื่องทำน้ำแข็งให้แก่บัญชีผู้ใช้</p>
+<p class="clause"><span class="cn">1.7</span><strong>หน้าเว็บของบริการ</strong> หมายถึง
+หน้าเว็บที่บริษัทจัดให้และแสดงผลภายในแอปพลิเคชัน PAE
+รวมถึงเมื่อท่านเลือกเปิดดูผ่านเบราว์เซอร์ของอุปกรณ์ เช่น หน้า Live Monitoring
+(patkolpae.com/dashboard) ซึ่งถือเป็นส่วนหนึ่งของบริการภายใต้ข้อตกลงนี้</p>
+<h2 id="th-s2"><span class="hn">2</span>บริการ</h2>
+<p class="clause"><span class="cn">2.1</span>บริษัทเสนอบริการติดตามและตรวจสอบข้อมูลเครื่องทำน้ำแข็งและเครื่องจักรแบบออนไลน์
+ซึ่งท่านสามารถเข้าถึงข้อมูลผ่านแอปพลิเคชัน PAE เพื่อให้เกิดการจัดการที่มีประสิทธิภาพ
+เนื้อหาบริการรวมถึงการตรวจสอบสถานะและขั้นตอนการทำงานของเครื่อง ข้อมูลการผลิต
+การประเมินต้นทุนค่าไฟฟ้า การแสดงภาพรวมการทำงานแบบ Live Monitoring
+การจัดเก็บข้อมูล และการแจ้งเตือน
+ฟังก์ชันดังกล่าวอาจถูกปรับปรุงหรือแก้ไขตามความต้องการหรือดุลยพินิจของบริษัท แอปพลิเคชัน PAE
+ดาวน์โหลดได้โดยไม่มีค่าใช้จ่ายและไม่มีการซื้อภายในแอป ค่าบริการ (ถ้ามี)
+เป็นไปตามสัญญาระหว่างบริษัทกับองค์กรที่ท่านสังกัด</p>
+<p class="clause"><span class="cn">2.2</span>บริการอาจถูกระงับหรือหยุดชะงักชั่วคราวอันเนื่องมาจากสาเหตุดังต่อไปนี้
+โดยไม่ถือว่าบริษัทผิดข้อตกลง</p>
+<p class="sub"><span class="sn">(ก)</span>การบำรุงรักษาตามกำหนดหรือกรณีฉุกเฉิน เช่น การปรับปรุงฐานข้อมูล
+การแก้ไขช่องโหว่ด้านความปลอดภัย หรือการขยายขีดความสามารถของระบบ</p>
+<p class="sub"><span class="sn">(ข)</span>ความขัดข้องของเซิร์ฟเวอร์หรืออุปกรณ์ฮาร์ดแวร์ที่เกี่ยวข้อง</p>
+<p class="sub"><span class="sn">(ค)</span>เหตุขัดข้องจากผู้ให้บริการระบบคลาวด์ (Cloud Outage)
+ซึ่งอยู่นอกเหนือการควบคุมของบริษัท</p>
+<p class="sub"><span class="sn">(ง)</span>ข้อผิดพลาดที่อาจเกิดขึ้นภายหลังการอัปเดตระบบ แม้จะผ่านการทดสอบแล้ว
+แต่อาจพบปัญหาที่ไม่คาดคิดในสภาพแวดล้อมการใช้งานจริง</p>
+<p>บริษัทจะใช้ความพยายามตามสมควรในการแจ้งให้ทราบล่วงหน้าในกรณีที่สามารถคาดการณ์ได้
+และจะดำเนินการแก้ไขโดยเร็วที่สุด</p>
+<h2 id="th-s3"><span class="hn">3</span>ขอบเขตของบริการ</h2>
+<p class="clause"><span class="cn">3.1</span>บริษัท มอบสิทธิให้ท่านในการใช้แอปพลิเคชัน PAE</p>
+<p class="clause"><span class="cn">3.2</span>ท่าน<strong>ไม่สามารถ</strong>มอบสิทธิต่อ ขาย ให้เช่า
+โอน หรือออกแอปพลิเคชัน PAE ในรูปแบบใดๆ หรือใช้แอปพลิเคชัน PAE
+เพื่อวัตถุประสงค์ทางการค้าอื่นนอกเหนือจากที่ได้รับอนุญาต</p>
+<p class="clause"><span class="cn">3.3</span>ท่านยอมรับว่าแอปพลิเคชัน PAE
+ใช้เพื่อวัตถุประสงค์ในการตรวจสอบและเก็บข้อมูลเครื่องจักรเท่านั้น
+หากจำเป็นต้องดำเนินการเชิงพาณิชย์อื่น จะต้องได้รับหนังสืออนุญาตล่วงหน้าจาก บริษัท</p>
+<p class="clause"><span class="cn">3.4</span>ท่านต้องรับผิดชอบต่อความถูกต้อง ความน่าเชื่อถือ ความครบถ้วน
+และความชอบด้วยกฎหมายของข้อมูลที่ท่านนำเข้าหรือตั้งค่าในระบบ
+ซึ่งรวมถึงการตรวจสอบและตั้งค่าอัตราค่าไฟฟ้าให้ตรงตามสัญญากับการไฟฟ้าหรือบิลค่าไฟฟ้าจริง
+และการกรอกรูปแบบตัวเลขให้ถูกต้องตามคู่มือการใช้งาน แม้ระบบจะกำหนดค่าเริ่มต้นไว้ให้ก็ตาม
+ท่านควรเก็บรักษาต้นฉบับหรือสำเนาของข้อมูลที่ท่านนำเข้าไว้ด้วยตนเอง ทั้งนี้
+ต้นทุนค่าไฟฟ้าที่แอปพลิเคชันคำนวณเป็นค่าโดยประมาณเพื่อใช้ประกอบการบริหารจัดการเท่านั้น
+และอาจแตกต่างจากบิลค่าไฟฟ้าจริง
+บริษัทไม่รับผิดชอบต่อความเสียหายหรือความคลาดเคลื่อนที่เกิดจากข้อมูลที่ท่านตั้งค่าหรือนำเข้า
+หรือจากการนำผลการคำนวณดังกล่าวไปใช้</p>
+<p class="clause"><span class="cn">3.5</span><strong>บัญชีผู้ใช้ถูกสร้างและจัดการโดยผู้ดูแลระบบของบริษัทเท่านั้น</strong>
+ท่านไม่สามารถสมัครสมาชิกหรือรีเซ็ตรหัสผ่านได้ด้วยตนเอง (หากลืมรหัสผ่าน
+ท่านต้องติดต่อผู้ดูแลระบบเพื่อรับรหัสผ่านใหม่)
+ท่านต้องรักษาชื่อผู้ใช้และรหัสผ่านไว้เป็นความลับอย่างเหมาะสม
+และต้องไม่เปิดเผยหรืออนุญาตให้บุคคลอื่นใช้บัญชีของท่าน
+เมื่อเข้าสู่ระบบครั้งแรกด้วยรหัสผ่านเริ่มต้นที่ผู้ดูแลระบบกำหนด
+แม้แอปพลิเคชันจะอนุญาตให้ท่านเลือกข้ามไว้ภายหลังได้
+ท่านควรเปลี่ยนรหัสผ่านใหม่ตามเงื่อนไขที่กำหนดโดยเร็วที่สุดเพื่อความปลอดภัยของบัญชี
+หากพบว่ามีการเข้าใช้บัญชีโดยไม่ได้รับอนุญาตหรือเหตุการณ์ด้านความปลอดภัยใด ๆ
+ท่านต้องเปลี่ยนรหัสผ่านและแจ้งบริษัททันที หากไม่ดำเนินการแจ้ง
+การกระทำทั้งหมดภายใต้บัญชีของท่านจะถือว่าท่านเป็นผู้ดำเนินการและรับผิดชอบ</p>
+<p class="clause"><span class="cn">3.6</span>บริษัทให้การสนับสนุนการใช้งานอย่างเต็มรูปแบบสำหรับแอปพลิเคชัน PAE เวอร์ชันล่าสุดเท่านั้น
+สำหรับเวอร์ชันที่ไม่ได้อัปเดต บริษัทอาจไม่สามารถรับประกันความเข้ากันได้ของฟังก์ชันทั้งหมด
+และการสนับสนุนทางเทคนิคอาจมีข้อจำกัดบางประการ
+ทั้งนี้บริษัทอาจยุติการสนับสนุนเวอร์ชันเก่าได้โดยแจ้งให้ทราบผ่านแอปพลิเคชัน PAE</p>
+<p class="clause"><span class="cn">3.7</span>ข้อมูลเครื่องจักรที่ถูกจัดเก็บผ่านระบบของบริษัทถือเป็นทรัพย์สินของบริษัท ผู้ใช้บริการไม่มีสิทธิส่งออก
+คัดลอก หรือถ่ายโอนข้อมูลดังกล่าวออกจากระบบไม่ว่าด้วยวิธีการใด
+เว้นแต่จะได้รับอนุญาตเป็นลายลักษณ์อักษรจากบริษัท ทั้งนี้
+ท่านสามารถยื่นคำขอรับข้อมูลได้ตามช่องทางที่ระบุไว้ในข้อ 10
+และข้อนี้ไม่กระทบต่อสิทธิของท่านในฐานะเจ้าของข้อมูลส่วนบุคคลตามกฎหมายคุ้มครองข้อมูลส่วนบุคคล</p>
+<p class="clause"><span class="cn">3.8</span>บริษัทจัดเก็บข้อมูลเครื่องจักรบนระบบของปีปฏิทินปัจจุบันและข้อมูลย้อนหลัง 2
+ปีปฏิทินโดยไม่รวมปีปัจจุบัน (เช่น ในปี พ.ศ. 2569 ระบบจะเก็บข้อมูลตั้งแต่วันที่ 1 มกราคม
+2567 เป็นต้นไป) ข้อมูลที่เกินระยะเวลาดังกล่าวจะถูกลบออกจากระบบโดยอัตโนมัติ ทั้งนี้
+ขอบเขตการเรียกดูข้อมูลย้อนหลังผ่านหน้าจอแอปพลิเคชัน PAE จะเป็นไปตามที่แต่ละฟังก์ชันกำหนด
+(เช่น ข้อมูลค่าไฟฟ้ารายเดือนแสดงสูงสุด 12 เดือนตามปีปฏิทิน
+และหน้าการแจ้งเตือนสามารถกรองดูข้อมูลย้อนหลังได้สูงสุด 7 วัน)</p>
+<p class="clause"><span class="cn">3.9</span>ท่านรับรองว่าท่านเป็นผู้บรรลุนิติภาวะ
+ได้รับมอบหมายหรือได้รับอนุญาตจากองค์กรที่ท่านสังกัดให้ใช้งานแอปพลิเคชัน PAE
+และข้อมูลที่ท่านให้แก่ผู้ดูแลระบบหรือบริษัทเพื่อสร้างบัญชีถูกต้องและเป็นปัจจุบัน</p>
+<p class="clause"><span class="cn">3.10</span>สิทธิในทรัพย์สินทางปัญญาทั้งหมดในแอปพลิเคชัน PAE และบริการ
+รวมถึงซอร์สโค้ด การออกแบบ เครื่องหมายการค้า และเนื้อหาต่าง ๆ
+เป็นของบริษัทหรือผู้อนุญาตให้ใช้สิทธิแก่บริษัท ข้อตกลงนี้ไม่ได้โอนสิทธิดังกล่าวให้แก่ท่าน</p>
+<p class="clause"><span class="cn">3.11</span>บัญชีผู้ใช้จัดทำโดยผู้ดูแลระบบของบริษัท
+แต่ละบัญชีใช้งานได้บนอุปกรณ์เดียว หากท่านเข้าสู่ระบบด้วยบัญชีเดียวกันบนอุปกรณ์ใหม่
+ระบบจะยุติการเข้าสู่ระบบบนอุปกรณ์เดิมโดยอัตโนมัติ
+และอุปกรณ์เดิมจะไม่ได้รับการแจ้งเตือนอีกต่อไป และแต่ละโรงน้ำแข็งใช้งานพร้อมกันได้สูงสุด 3
+บัญชี (หรือตามจำนวนสิทธิ์ที่บริษัทกำหนด) หากมีการเข้าใช้งานครบตามจำนวนที่กำหนดแล้ว
+บัญชีอื่นจะไม่สามารถเข้าสู่ระบบได้จนกว่าจะมีบัญชีที่ออกจากระบบ ทั้งนี้
+บริษัทเป็นผู้กำหนดระยะเวลาการเข้าสู่ระบบ และขอสงวนสิทธิ์ในการระงับหรือลบบัญชีผู้ใช้</p>
+<h2 id="th-s4"><span class="hn">4</span>มาตรฐานการใช้งาน</h2>
+<p>ท่านต้องใช้แอปพลิเคชัน PAE ในลักษณะปกติ
+การกระทำต่อไปนี้ถือเป็นการละเมิดมาตรฐาน:</p>
+<ol type="1">
+<li><p>ออกหรือแชร์ไวรัสคอมพิวเตอร์ เวิร์ม
+หรือรหัสที่เป็นอันตรายที่ทำลายระบบหรือข้อมูล</p></li>
+<li><p>เก็บข้อมูลผู้ใช้อื่นโดยไม่ได้รับอนุญาต</p></li>
+<li><p>ใช้งานในลักษณะอัตโนมัติที่ส่งผลเสียต่อระบบ ทำให้เซิร์ฟเวอร์ทำงานหนักเกินไป
+หรือรบกวนเครือข่าย</p></li>
+<li><p>พยายามเข้าถึงข้อมูลเซิร์ฟเวอร์หรือข้อมูลการสื่อสารโดยไม่ได้รับอนุญาต</p></li>
+<li><p>รบกวนการใช้งานของผู้ใช้อื่น</p></li>
+<li><p>ทำวิศวกรรมย้อนกลับ (Reverse Engineering) ถอดรหัส แยกส่วน
+หรือดัดแปลงแอปพลิเคชัน PAE เว้นแต่กฎหมายอนุญาตให้กระทำได้</p></li>
+<li><p>ใช้แอปพลิเคชัน PAE เพื่อการใดที่ขัดต่อกฎหมาย</p></li>
+</ol>
+<h2 id="th-s5"><span class="hn">5</span>นโยบายความเป็นส่วนตัว</h2>
+<p>การปกป้องข้อมูลส่วนบุคคลของท่านเป็นสิ่งสำคัญสำหรับเรา
+บริษัทได้จัดทำนโยบายความเป็นส่วนตัวเพื่อระบุรายละเอียดเกี่ยวกับการเก็บรวบรวม การใช้
+การเปิดเผย และการคุ้มครองข้อมูลของท่าน ซึ่งท่านสามารถอ่านได้ภายในแอปพลิเคชัน PAE
+และบนเว็บไซต์ของบริษัท โปรดอ่านนโยบายความเป็นส่วนตัวอย่างละเอียด</p>
+<h2 id="th-s6"><span class="hn">6</span>ข้อยกเว้นและความรับผิดชอบ</h2>
+<p class="clause"><span class="cn">6.1</span>บริษัท
+จะพยายามอย่างเต็มที่เพื่อให้เกิดความปลอดภัยและความถูกต้องของข้อมูล
+แต่ไม่สามารถรับประกันได้ทั้งหมดเนื่องจากข้อจำกัดทางเทคโนโลยี
+ซึ่งรวมถึงแต่ไม่จำกัดเพียงสาเหตุดังต่อไปนี้</p>
+<p class="sub"><span class="sn">(ก)</span>อุปกรณ์ตรวจวัด (Sensor) อาจเสื่อมสภาพ ไม่ได้รับการสอบเทียบ (Calibrate)
+หรือมีค่าเบี่ยงเบน (Drift) ตามอายุการใช้งาน
+ซึ่งอยู่ในความรับผิดชอบของผู้ใช้บริการในการบำรุงรักษา</p>
+<p class="sub"><span class="sn">(ข)</span>ความล่าช้าของเครือข่าย (Network Delay)
+อันเนื่องมาจากคุณภาพสัญญาณอินเทอร์เน็ตฝั่งผู้ใช้บริการ อาจส่งผลให้ข้อมูลถึงเซิร์ฟเวอร์ล่าช้า</p>
+<p class="sub"><span class="sn">(ค)</span>ความล่าช้าของข้อมูล (Data Latency)
+ที่เกิดจากระยะเวลาในการประมวลผลระหว่างอุปกรณ์ส่งข้อมูล (Gateway)
+การส่งข้อมูลขึ้นระบบคลาวด์ และการซิงค์กับแอปพลิเคชัน PAE</p>
+<p class="sub"><span class="sn">(ง)</span>ความขัดข้องของระบบเชื่อมต่อ (API/Gateway)
+ซึ่งอาจทำให้ข้อมูลบางส่วนขาดหายหรือไม่ครบถ้วน</p>
+<p class="sub"><span class="sn">(จ)</span><strong>การแจ้งเตือน (Push Notification)</strong>
+<strong>จะส่งไปยังอุปกรณ์เฉพาะเมื่อท่านอนุญาตการแจ้งเตือนและยังเข้าสู่ระบบอยู่บนอุปกรณ์นั้นเท่านั้น</strong>
+(หากไม่อนุญาต ออกจากระบบ หรือมีการเข้าสู่ระบบบนอุปกรณ์อื่น ท่านจะไม่ได้รับ Push
+Notification แต่ยังสามารถตรวจสอบประวัติได้ในหน้าการแจ้งเตือนเมื่อเข้าสู่ระบบ) นอกจากนี้
+การแจ้งเตือนอาจล่าช้าหรือไม่ถึงอุปกรณ์ของท่านอันเนื่องมาจากบริการของผู้ให้บริการภายนอก
+สัญญาณอินเทอร์เน็ต หรือการตั้งค่าของอุปกรณ์
+<strong>ท่านจึงไม่ควรอาศัยการแจ้งเตือนเป็นช่องทางเดียวในการเฝ้าระวังความผิดปกติของเครื่องจักร</strong></p>
+<p class="clause"><span class="cn">6.2</span>บริษัทไม่รับผิดชอบต่อความสูญหายโดยตรงหรือโดยอ้อมที่เกิดจากเหตุสุดวิสัย เช่น ภัยธรรมชาติ
+การโจมตีทางไซเบอร์ หรือความขัดข้องของอินเทอร์เน็ตที่อยู่นอกเหนือการควบคุม</p>
+<p class="clause"><span class="cn">6.3</span>การดาวน์โหลดหรือใช้งานแอปพลิเคชัน PAE
+จากแหล่งอื่นนอกเหนือจาก App Store หรือ Google Play
+หรือซอฟต์แวร์ที่ไม่ได้รับอนุญาตอย่างเป็นทางการจากบริษัทอาจมีความเสี่ยง
+ซึ่งบริษัทจะไม่รับผิดชอบต่อความเสียหายใด ๆ ที่เกิดขึ้นจากกรณีดังกล่าว</p>
+<p class="clause"><span class="cn">6.4</span>บริษัทไม่รับผิดชอบต่อความเสียหายที่เกิดจากการกระทำหรือความบกพร่องของผู้ใช้บริการเอง
+ซึ่งรวมถึงแต่ไม่จำกัดเพียง:</p>
+<p class="sub"><span class="sn">(ก)</span>การไม่เปลี่ยนรหัสผ่านเริ่มต้น การตั้งรหัสผ่านที่ไม่ปลอดภัยเพียงพอ
+หรือการจัดเก็บรหัสผ่านในลักษณะที่บุคคลอื่นสามารถเข้าถึงได้</p>
+<p class="sub"><span class="sn">(ข)</span>การแบ่งปันชื่อบัญชีและรหัสผ่านให้บุคคลอื่นใช้งาน ซึ่งถือเป็นการละเมิดข้อกำหนดในข้อ
+3.5</p>
+<p class="sub"><span class="sn">(ค)</span>การที่อุปกรณ์ของผู้ใช้บริการถูกโจมตีหรือติดมัลแวร์
+อันเป็นผลจากการขาดมาตรการรักษาความปลอดภัยที่เหมาะสมในฝั่งผู้ใช้บริการ</p>
+<p class="clause"><span class="cn">6.5</span>บริษัทไม่รับผิดชอบต่อปัญหาการใช้งาน ข้อผิดพลาด
+หรือความเสียหายใดๆ ที่เกิดจากการใช้แอปพลิเคชัน PAE
+ในเวอร์ชันที่ไม่ใช่เวอร์ชันล่าสุดหรือเวอร์ชันที่พ้นระยะสนับสนุนตามข้อ 3.6
+ทั้งนี้รวมถึงกรณีที่ข้อผิดพลาดดังกล่าวได้รับการแก้ไขแล้วในเวอร์ชันที่ใหม่กว่า</p>
+<p class="clause"><span class="cn">6.6</span>ในกรณียกเลิกบริการ
+บริษัทสงวนสิทธิ์ในการลบข้อมูลเครื่องจักรของผู้ใช้บริการ<strong>ภายในระยะเวลาที่บริษัทกำหนด
+นับจากวันที่สิ้นสุดบริการ</strong> โดยไม่มีหน้าที่ส่งออกข้อมูลให้แก่ผู้ใช้บริการ ทั้งนี้
+ข้อมูลส่วนบุคคลของท่านจะได้รับการจัดการตามนโยบายความเป็นส่วนตัว</p>
+<p class="clause"><span class="cn">6.7</span>ข้อมูล รายงานการวิเคราะห์ การแจ้งเตือน
+และผลการคาดการณ์ที่แสดงในแอปพลิเคชัน PAE เป็นเพียงข้อมูลประกอบการตัดสินใจ นอกจากนี้
+ตัวเลขน้ำหนักน้ำแข็งและต้นทุนค่าไฟฟ้าที่แสดงในแอปพลิเคชันเป็นค่าโดยประมาณเท่านั้น
+โดยการคำนวณค่าไฟฟ้าพิจารณาเฉพาะค่าพลังงานไฟฟ้า (Energy Charge)
+และค่าความต้องการพลังไฟฟ้า (Demand Charge) ตามอัตราที่ตั้งค่าไว้ ไม่รวมค่าบริการ
+ค่าไฟฟ้าผันแปร (Ft) ภาษีมูลค่าเพิ่ม (VAT) หรือค่าใช้จ่ายอื่นใด
+จึงไม่สามารถใช้แทนบิลค่าไฟฟ้าจริง</p>
+<p class="clause"><span class="cn">6.8</span>ข้อยกเว้นและข้อจำกัดความรับผิดตามข้อ 6
+นี้ไม่ใช้บังคับกับความเสียหายที่เกิดจากการกระทำโดยจงใจหรือประมาทเลินเล่ออย่างร้ายแรงของบริษัท
+หรือกรณีอื่นใดที่กฎหมายห้ามมิให้ยกเว้นหรือจำกัดความรับผิด</p>
+<h2 id="th-s7"><span class="hn">7</span>การสิ้นสุดข้อตกลง</h2>
+<p class="clause"><span class="cn">7.1</span>หากท่านละเมิดข้อตกลง
+บริษัทมีสิทธิระงับหรือยกเลิกการให้สิทธิใช้งานแอปพลิเคชัน PAE ได้ทันที</p>
+<p class="clause"><span class="cn">7.2</span>ท่านสามารถเลิกใช้บริการได้ทุกเมื่อ โดยหยุดใช้งานแอปพลิเคชัน
+PAE และลบบัญชีผู้ใช้ด้วยตนเองผ่านเมนู “บัญชีผู้ใช้งาน” &gt; “ลบบัญชี”
+(ซึ่งไม่สามารถเรียกคืนบัญชีได้)
+หรือยื่นคำขอลบบัญชีผู้ใช้ตามวิธีการที่ระบุไว้ในนโยบายความเป็นส่วนตัว</p>
+<p class="clause"><span class="cn">7.3</span>บริษัทอาจยุติการให้บริการทั้งหมดหรือบางส่วน
+โดยแจ้งให้ท่านทราบล่วงหน้าตามสมควรผ่านแอปพลิเคชัน PAE หรือช่องทางที่เหมาะสม</p>
+<p class="clause"><span class="cn">7.4</span>เมื่อสิทธิการใช้งานสิ้นสุดลง ท่านต้องหยุดใช้แอปพลิเคชัน PAE
+และลบแอปพลิเคชันดังกล่าวออกจากอุปกรณ์ทั้งหมดของท่าน</p>
+<p class="clause"><span class="cn">7.5</span><strong>บริษัทหรือผู้ดูแลระบบอาจระงับหรือลบบัญชีผู้ใช้ของท่านได้ตามความจำเป็นในการให้บริการหรือการรักษาความปลอดภัย</strong>
+(ไม่จำกัดเฉพาะกรณีที่ท่านละเมิดข้อตกลง) เมื่อบัญชีถูกระงับหรือลบ
+ท่านจะถูกออกจากระบบโดยอัตโนมัติและไม่สามารถเข้าสู่ระบบด้วยบัญชีนั้นได้อีก</p>
+<h2 id="th-s8"><span class="hn">8</span>กฎหมายที่บังคับใช้</h2>
+<p class="clause"><span class="cn">8.1</span>การบังคับใช้ การตีความ และการระงับข้อพิพาทของข้อตกลงนี้
+ให้เป็นไปตามกฎหมายของประเทศไทย</p>
+<p class="clause"><span class="cn">8.2</span>หากมีข้อพิพาทที่เกิดขึ้น ให้พยายามเจรจาฉันมิตรเป็นอันดับแรก
+หากไม่สำเร็จให้ส่งฟ้องต่อศาลที่มีอำนาจพิจารณาในประเทศไทย</p>
+<h2 id="th-s9"><span class="hn">9</span>ข้อกำหนดทั่วไป</h2>
+<p class="clause"><span class="cn">9.1</span>ข้อตกลงนี้จัดทำขึ้นเป็นภาษาไทย และอาจจัดทำเป็นภาษาอื่นด้วย
+หากข้อความในฉบับภาษาไทยและฉบับภาษาอื่นขัดหรือแย้งกัน ให้ถือตามฉบับภาษาไทย</p>
+<p class="clause"><span class="cn">9.2</span>หากข้อกำหนดใดในข้อตกลงนี้ตกเป็นโมฆะหรือใช้บังคับไม่ได้
+ให้ข้อกำหนดส่วนที่เหลือยังคงมีผลใช้บังคับต่อไป</p>
+<p class="clause"><span class="cn">9.3</span>การที่บริษัทไม่ใช้สิทธิหรือใช้สิทธิล่าช้าตามข้อตกลงนี้
+ไม่ถือเป็นการสละสิทธิดังกล่าว</p>
+<p class="clause"><span class="cn">9.4</span>ท่านต้องปฏิบัติตามข้อกำหนดการใช้งานของ App Store หรือ
+Google Play ที่ท่านใช้ดาวน์โหลดแอปพลิเคชัน PAE ด้วย ทั้งนี้ Apple Inc. และ Google
+LLC ไม่ใช่คู่สัญญาในข้อตกลงนี้ และไม่มีหน้าที่ในการให้บริการ บำรุงรักษา
+หรือสนับสนุนแอปพลิเคชัน PAE</p>
+<p class="clause"><span class="cn">9.5</span>ข้อกำหนดเพิ่มเติมสำหรับแอปพลิเคชัน PAE ที่ดาวน์โหลดจาก App
+Store</p>
+<p class="sub"><span class="sn">(ก)</span>ข้อตกลงนี้ทำขึ้นระหว่างท่านกับบริษัทเท่านั้น มิใช่กับ Apple Inc. (“Apple”)
+และบริษัทเป็นผู้รับผิดชอบต่อแอปพลิเคชัน PAE และเนื้อหาของแอปพลิเคชันแต่เพียงผู้เดียว</p>
+<p class="sub"><span class="sn">(ข)</span>สิทธิการใช้งานตามข้อ 3.1 จำกัดเฉพาะการใช้บนผลิตภัณฑ์ของ Apple
+ที่ท่านเป็นเจ้าของหรือควบคุม และตามกฎการใช้งาน (Usage Rules)
+ที่กำหนดไว้ในข้อกำหนดการให้บริการของ App Store</p>
+<p class="sub"><span class="sn">(ค)</span>หากแอปพลิเคชัน PAE ไม่เป็นไปตามการรับประกันใดที่ใช้บังคับ ท่านอาจแจ้ง Apple
+และ Apple จะคืนเงินค่าซื้อแอปพลิเคชัน (ถ้ามี) ให้แก่ท่าน ทั้งนี้
+ภายในขอบเขตสูงสุดที่กฎหมายอนุญาต Apple ไม่มีหน้าที่รับประกันอื่นใดเกี่ยวกับแอปพลิเคชัน
+PAE</p>
+<p class="sub"><span class="sn">(ง)</span>บริษัท มิใช่ Apple
+เป็นผู้รับผิดชอบต่อข้อเรียกร้องของท่านหรือบุคคลที่สามเกี่ยวกับแอปพลิเคชัน PAE
+หรือการครอบครองหรือใช้แอปพลิเคชันดังกล่าว
+ซึ่งรวมถึงข้อเรียกร้องเกี่ยวกับความรับผิดต่อผลิตภัณฑ์
+ข้อเรียกร้องว่าแอปพลิเคชันไม่เป็นไปตามกฎหมายหรือข้อบังคับที่ใช้บังคับ
+และข้อเรียกร้องตามกฎหมายคุ้มครองผู้บริโภค กฎหมายความเป็นส่วนตัว
+หรือกฎหมายทำนองเดียวกัน</p>
+<p class="sub"><span class="sn">(จ)</span>หากบุคคลที่สามอ้างว่าแอปพลิเคชัน PAE
+หรือการครอบครองและใช้แอปพลิเคชันของท่านละเมิดสิทธิในทรัพย์สินทางปัญญาของบุคคลนั้น บริษัท
+มิใช่ Apple เป็นผู้รับผิดชอบในการตรวจสอบ ต่อสู้ ระงับข้อพิพาท
+และชำระหนี้ตามข้อเรียกร้องดังกล่าว</p>
+<p class="sub"><span class="sn">(ฉ)</span>ท่านรับรองว่าท่านไม่ได้อยู่ในประเทศที่ถูกรัฐบาลสหรัฐอเมริกาคว่ำบาตรทางการค้าหรือกำหนดให้เป็นประเทศที่สนับสนุนการก่อการร้าย
+และท่านไม่ได้อยู่ในบัญชีรายชื่อบุคคลต้องห้ามหรือถูกจำกัดของรัฐบาลสหรัฐอเมริกา</p>
+<p class="sub"><span class="sn">(ช)</span>ท่านต้องปฏิบัติตามข้อตกลงของบุคคลที่สามที่เกี่ยวข้องเมื่อใช้งานแอปพลิเคชัน PAE เช่น
+ข้อตกลงกับผู้ให้บริการอินเทอร์เน็ตหรือเครือข่ายโทรศัพท์เคลื่อนที่ของท่าน</p>
+<p class="sub"><span class="sn">(ซ)</span>คำถาม ข้อร้องเรียน หรือข้อเรียกร้องใด ๆ เกี่ยวกับแอปพลิเคชัน PAE
+โปรดส่งถึงบริษัทตามชื่อ ที่อยู่ และช่องทางติดต่อที่ระบุไว้ในข้อ 10</p>
+<p class="sub"><span class="sn">(ฌ)</span>ท่านรับทราบและตกลงว่า Apple และบริษัทในเครือของ Apple
+เป็นบุคคลภายนอกผู้รับประโยชน์ตามข้อตกลงนี้ และเมื่อท่านยอมรับข้อตกลงนี้ Apple
+มีสิทธิบังคับใช้ข้อตกลงนี้กับท่านในฐานะบุคคลภายนอกผู้รับประโยชน์</p>
+<p class="clause"><span class="cn">9.6</span>ในกรณีที่ข้อตกลงนี้ขัดหรือแย้งกับสัญญาที่บริษัททำไว้กับองค์กรที่ท่านสังกัด
+ให้ถือตามสัญญาดังกล่าวเฉพาะในส่วนที่ขัดหรือแย้งกัน
+และให้ข้อกำหนดอื่นของข้อตกลงนี้ยังคงมีผลใช้บังคับต่อไป</p>
+<h2 id="th-s10"><span class="hn">10</span>ติดต่อเรา</h2><p>หากท่านมีข้อสงสัยเกี่ยวกับข้อตกลงนี้ โปรดติดต่อ</p><div class="contact-box">
+<p>บริษัท พัฒน์กล ไอซ์ โซลูชั่นส์ จำกัด</p>
+<p>เลขที่ 129 หมู่ที่ 3 ถนนเพชรเกษม ตำบลห้วยโรง อำเภอเขาย้อย จังหวัดเพชรบุรี
+76140</p>
+<p>อีเมล: <a href="mailto:pae@patkolicesolutions.com">pae@patkolicesolutions.com</a></p>
+<p>โทรศัพท์: <a href="tel:+66837896978">+66 83 789 6978</a></p>
+</div>
+    <a class="top-link" href="#">↑ กลับด้านบน</a>
+  </article>
+  <article class="card doc" lang="en" data-lang="en">
+    <p class="note">This English version is a translation provided for convenience. In the event of any conflict or inconsistency, the Thai version shall prevail.</p>
+<h2 class="intro-h">Welcome to the PAE Application</h2>
+<p>Please read these Terms carefully so that you understand your rights
+and the conditions for using the service, in particular the provisions
+concerning limitations and exclusions, which are shown in
+<strong>bold</strong> for ease of reading. If you have any questions,
+please contact the Company through the channels specified in Clause
+10.</p>
+<p>Use of the PAE Application requires that you first read and accept
+the provisions of these Terms, including other related agreements and
+regulations. When you tick the box to accept the terms on the sign-in
+page, or begin using the PAE Application in any way, you are deemed to
+have read and accepted all of the provisions. <strong>In the event of a
+breach of these Terms, the Company reserves the right to limit, suspend
+or terminate the service, and to carry out investigations as
+appropriate.</strong></p>
+<p>These Terms are made between you and PATKOL ICE SOLUTIONS CO., LTD.,
+and shall be read together with the Privacy Policy of the PAE
+Application, which is a separate document that you can read at any time
+via the sign-in page or the “Account” menu within the application. If
+these Terms are revised or changed, the Company will announce such
+changes through appropriate channels, such as within the PAE Application
+or on the Company’s website, and such announcement shall be deemed
+sufficient notice. The revised Terms take effect from the date specified
+in the announcement. For material changes, the Company will give
+reasonable advance notice. Continued use after the revised Terms take
+effect shall be deemed acceptance of the changed provisions.</p>
+<h2 id="en-s1"><span class="hn">1</span>Definitions</h2>
+<p class="clause"><span class="cn">1.1</span><strong>Company</strong> means PATKOL ICE
+SOLUTIONS CO., LTD.</p>
+<p class="clause"><span class="cn">1.2</span><strong>PAE Application</strong> means the
+application appearing under the name “PAE Tube Ice” on application
+stores, developed by the Company, downloaded from the App Store or
+Google Play and installed on mobile devices running the iOS or Android
+operating system at the minimum version supported by the Company.</p>
+<p class="clause"><span class="cn">1.3</span><strong>You</strong> or <strong>User</strong> means a person who
+has been given a user account or who uses the PAE Application.</p>
+<p class="clause"><span class="cn">1.4</span><strong>Service</strong> means the service provided to you by the
+Company, which you can use on a mobile device through the PAE
+Application, including the Service Web Pages.</p>
+<p class="clause"><span class="cn">1.5</span><strong>Machine Data</strong> means technical data received from
+ice machines or machinery connected to the Service, such as operating
+status and stage, ice harvest time, production cycles, average
+production time, estimated ice weight, accumulated operating hours,
+electricity consumption data, temperature, pressure, electric current
+values and notification records.</p>
+<p class="clause"><span class="cn">1.6</span><strong>Administrator</strong> means the Company’s system
+administrator (or a person designated by the Company) who is responsible
+for creating and managing user accounts, resetting passwords, and
+assigning access rights to ice plant and ice machine data to user
+accounts.</p>
+<p class="clause"><span class="cn">1.7</span><strong>Service Web Pages</strong> means web pages provided by
+the Company and displayed within the PAE Application, including when you
+choose to open them in your device’s browser, such as the Live
+Monitoring page (patkolpae.com/dashboard), which form part of the
+Service under these Terms.</p>
+<h2 id="en-s2"><span class="hn">2</span>Service</h2>
+<p class="clause"><span class="cn">2.1</span>The Company offers an online service for
+monitoring and checking data of ice machines and machinery, which you
+can access through the PAE Application for efficient management. The
+Service includes checking the operating status and stages of machines,
+production data, electricity cost assessment, an overview of operation
+via Live Monitoring, data storage and notifications. These functions may
+be improved or modified according to the Company’s needs or discretion.
+The PAE Application can be downloaded free of charge and has no in-app
+purchases. Service fees (if any) are as set out in the agreement between
+the Company and the organization you belong to.</p>
+<p class="clause"><span class="cn">2.2</span>The Service may be suspended or temporarily
+interrupted for the following reasons, without the Company being deemed
+in breach of these Terms:</p>
+<p class="sub"><span class="sn">(a)</span>Scheduled or emergency maintenance, such as database updates,
+fixing security vulnerabilities, or expanding system capacity</p>
+<p class="sub"><span class="sn">(b)</span>Failure of servers or related hardware</p>
+<p class="sub"><span class="sn">(c)</span>Outages of cloud service providers (Cloud Outage) beyond the
+Company’s control</p>
+<p class="sub"><span class="sn">(d)</span>Errors that may occur after a system update which, although
+tested, may reveal unexpected problems in the actual operating
+environment</p>
+<p>The Company will use reasonable efforts to give advance notice where
+it can be foreseen, and will fix the problem as quickly as possible.</p>
+<h2 id="en-s3"><span class="hn">3</span>Scope of Service</h2>
+<p class="clause"><span class="cn">3.1</span>The Company grants you the right to use the PAE
+Application.</p>
+<p class="clause"><span class="cn">3.2</span>You <strong>may not</strong> sublicense, sell,
+rent, transfer or distribute the PAE Application in any form, or use the
+PAE Application for any other commercial purpose beyond what is
+permitted.</p>
+<p class="clause"><span class="cn">3.3</span>You acknowledge that the PAE Application is used
+solely for the purpose of monitoring and storing machine data. Any other
+commercial operation requires prior written permission from the
+Company.</p>
+<p class="clause"><span class="cn">3.4</span>You are responsible for the accuracy,
+reliability, completeness and lawfulness of the data you enter or
+configure in the system, including checking and setting electricity
+tariffs to match your contract with the electricity authority or your
+actual electricity bill, and entering numbers in the correct format as
+described in the user manual, even though the system provides default
+values. You should keep the originals or copies of the data you enter
+yourself. The electricity cost calculated by the application is an
+estimate for management purposes only and may differ from your actual
+electricity bill. The Company is not responsible for any damage or
+discrepancy arising from data you configure or enter, or from the use of
+such calculation results.</p>
+<p class="clause"><span class="cn">3.5</span><strong>User accounts are created and managed
+only by the Company’s Administrator.</strong> You cannot sign up or
+reset your password yourself (if you forget your password, you must
+contact the Administrator to obtain a new one). You must keep your
+username and password appropriately confidential and must not disclose
+them or allow any other person to use your account. When you sign in for
+the first time with the initial password set by the Administrator, even
+though the application allows you to skip this for later, you should
+change to a new password according to the specified conditions as soon
+as possible for the security of your account. If you discover any
+unauthorized use of your account or any security incident, you must
+change your password and notify the Company immediately. If you fail to
+do so, all actions under your account will be deemed to have been
+carried out by you, and you shall be responsible for them.</p>
+<p class="clause"><span class="cn">3.6</span>The Company provides full support only for the
+latest version of the PAE Application. For versions that have not been
+updated, the Company may not be able to guarantee the compatibility of
+all functions, and technical support may be subject to certain
+limitations. The Company may end support for older versions by giving
+notice through the PAE Application.</p>
+<p class="clause"><span class="cn">3.7</span>Machine Data stored through the Company’s system
+is the property of the Company. Users have no right to export, copy or
+transfer such data out of the system by any means, unless permitted in
+writing by the Company. You may submit a request to receive data through
+the channels specified in Clause 10, and this clause does not affect
+your rights as a data subject under personal data protection law.</p>
+<p class="clause"><span class="cn">3.8</span>The Company stores Machine Data in the system
+for the current calendar year and the previous 2 calendar years,
+excluding the current year (for example, in B.E. 2569 (2026), the system
+stores data from 1 January B.E. 2567 (2024) onward). Data older than
+this period is automatically deleted from the system. The range of
+historical data that can be viewed on the PAE Application screens is as
+defined by each function (for example, monthly electricity cost data is
+shown for up to 12 months by calendar year, and the notifications page
+can filter data up to 7 days back).</p>
+<p class="clause"><span class="cn">3.9</span>You represent that you are of legal age, that
+you have been assigned or authorized by the organization you belong to
+to use the PAE Application, and that the information you provide to the
+Administrator or the Company to create an account is accurate and up to
+date.</p>
+<p class="clause"><span class="cn">3.10</span>All intellectual property rights in the PAE
+Application and the Service, including source code, design, trademarks
+and content, belong to the Company or its licensors. These Terms do not
+transfer such rights to you.</p>
+<p class="clause"><span class="cn">3.11</span>User accounts are created by the Company’s
+Administrator. Each account can be used on one device. If you sign in
+with the same account on a new device, the system will automatically end
+the sign-in on the previous device, and the previous device will no
+longer receive notifications. Each ice plant can have up to 3 accounts
+in use at the same time (or the number of licenses set by the Company).
+When the set number of accounts in use has been reached, other accounts
+cannot sign in until an account signs out. The Company determines the
+sign-in session duration and reserves the right to suspend or delete
+user accounts.</p>
+<h2 id="en-s4"><span class="hn">4</span>Standards of Use</h2>
+<p>You must use the PAE Application in a normal manner. The following
+actions are considered violations of the standards:</p>
+<ol>
+<li><p>Releasing or sharing computer viruses, worms or malicious code
+that damages systems or data</p></li>
+<li><p>Collecting other users’ data without permission</p></li>
+<li><p>Automated use that harms the system, overloads the servers or
+disrupts the network</p></li>
+<li><p>Attempting to access server data or communication data without
+authorization</p></li>
+<li><p>Interfering with other users’ use</p></li>
+<li><p>Reverse engineering, decompiling, disassembling or modifying the
+PAE Application, unless permitted by law</p></li>
+<li><p>Using the PAE Application for any unlawful purpose</p></li>
+</ol>
+<h2 id="en-s5"><span class="hn">5</span>Privacy Policy</h2>
+<p>Protecting your personal data is important to us. The Company has
+prepared a Privacy Policy setting out details on the collection, use,
+disclosure and protection of your data, which you can read within the
+PAE Application and on the Company’s website. Please read the Privacy
+Policy carefully.</p>
+<h2 id="en-s6"><span class="hn">6</span>Exclusions and Liability</h2>
+<p class="clause"><span class="cn">6.1</span>The Company will make every effort to ensure the
+security and accuracy of data, but cannot fully guarantee them due to
+technological limitations, including but not limited to the following
+causes:</p>
+<p class="sub"><span class="sn">(a)</span>Sensors may deteriorate, may not be calibrated, or may drift over
+their service life, which is the User’s responsibility to maintain</p>
+<p class="sub"><span class="sn">(b)</span>Network delay due to the quality of the User’s internet signal
+may cause data to reach the server late</p>
+<p class="sub"><span class="sn">(c)</span>Data latency arising from processing time between the data
+transmitting device (Gateway), the upload of data to the cloud, and
+syncing with the PAE Application</p>
+<p class="sub"><span class="sn">(d)</span>Failure of connection systems (API/Gateway), which may cause some
+data to be missing or incomplete</p>
+<p class="sub"><span class="sn">(e)</span><strong>Push Notifications</strong> <strong>are sent to a device
+only when you have allowed notifications and are still signed in on that
+device</strong> (if you do not allow them, sign out, or sign in on
+another device, you will not receive Push Notifications, but you can
+still check the history on the notifications page when signed in). In
+addition, notifications may be delayed or may not reach your device due
+to third-party provider services, internet signal, or device settings.
+<strong>You should therefore not rely on notifications as the only means
+of monitoring machine abnormalities.</strong></p>
+<p class="clause"><span class="cn">6.2</span>The Company is not responsible for any direct or
+indirect loss arising from force majeure, such as natural disasters,
+cyber attacks, or internet failures beyond its control.</p>
+<p class="clause"><span class="cn">6.3</span>Downloading or using the PAE Application from
+sources other than the App Store or Google Play, or software not
+officially authorized by the Company, may involve risks, and the Company
+will not be responsible for any damage arising in such cases.</p>
+<p class="clause"><span class="cn">6.4</span>The Company is not responsible for damage caused
+by the User’s own actions or failures, including but not limited to:</p>
+<p class="sub"><span class="sn">(a)</span>Not changing the initial password, setting an insufficiently
+secure password, or storing the password in a way that other people can
+access</p>
+<p class="sub"><span class="sn">(b)</span>Sharing the account name and password with other people, which is
+a breach of Clause 3.5</p>
+<p class="sub"><span class="sn">(c)</span>The User’s device being attacked or infected with malware as a
+result of a lack of appropriate security measures on the User’s side</p>
+<p class="clause"><span class="cn">6.5</span>The Company is not responsible for any usage
+problems, errors or damage arising from using a version of the PAE
+Application that is not the latest version or that is beyond the support
+period under Clause 3.6, including cases where such errors have already
+been fixed in a newer version.</p>
+<p class="clause"><span class="cn">6.6</span>In the event of service cancellation, the
+Company reserves the right to delete the User’s Machine Data
+<strong>within the period set by the Company from the date the service
+ends</strong>, without any obligation to export the data to the User.
+Your personal data will be handled in accordance with the Privacy
+Policy.</p>
+<p class="clause"><span class="cn">6.7</span>Data, analysis reports, notifications and
+forecast results displayed in the PAE Application are information to
+support decision-making only. In addition, the ice weight and
+electricity cost figures shown in the application are estimates only.
+The electricity cost calculation considers only the Energy Charge and
+the Demand Charge at the configured rates, and does not include service
+charges, the fuel adjustment charge (Ft), value added tax (VAT) or any
+other expenses, and therefore cannot be used in place of the actual
+electricity bill.</p>
+<p class="clause"><span class="cn">6.8</span>The exclusions and limitations of liability in
+this Clause 6 do not apply to damage arising from willful misconduct or
+gross negligence of the Company, or to any other case in which the law
+prohibits the exclusion or limitation of liability.</p>
+<h2 id="en-s7"><span class="hn">7</span>Termination</h2>
+<p class="clause"><span class="cn">7.1</span>If you breach these Terms, the Company has the
+right to suspend or revoke your right to use the PAE Application
+immediately.</p>
+<p class="clause"><span class="cn">7.2</span>You may stop using the Service at any time by
+ceasing to use the PAE Application and deleting your user account
+yourself via the “Account” &gt; “Delete Account” menu (the account
+cannot be recovered), or by submitting a request to delete your user
+account in the manner described in the Privacy Policy.</p>
+<p class="clause"><span class="cn">7.3</span>The Company may terminate all or part of the
+Service by giving you reasonable advance notice through the PAE
+Application or other appropriate channels.</p>
+<p class="clause"><span class="cn">7.4</span>When your right of use ends, you must stop using
+the PAE Application and delete it from all of your devices.</p>
+<p class="clause"><span class="cn">7.5</span><strong>The Company or the Administrator may
+suspend or delete your user account as necessary for the provision of
+the Service or for security</strong> (not limited to cases where you
+breach these Terms). When an account is suspended or deleted, you will
+be automatically signed out and will no longer be able to sign in with
+that account.</p>
+<h2 id="en-s8"><span class="hn">8</span>Governing Law</h2>
+<p class="clause"><span class="cn">8.1</span>The enforcement, interpretation and dispute
+resolution of these Terms shall be governed by the laws of Thailand.</p>
+<p class="clause"><span class="cn">8.2</span>In the event of a dispute, the parties shall
+first attempt to negotiate amicably. If unsuccessful, the dispute shall
+be submitted to a competent court in Thailand.</p>
+<h2 id="en-s9"><span class="hn">9</span>General Provisions</h2>
+<p class="clause"><span class="cn">9.1</span>These Terms are made in the Thai language and
+may also be made in other languages. In the event of any conflict or
+inconsistency between the Thai version and a version in another
+language, the Thai version shall prevail.</p>
+<p class="clause"><span class="cn">9.2</span>If any provision of these Terms becomes void or
+unenforceable, the remaining provisions shall continue in full force and
+effect.</p>
+<p class="clause"><span class="cn">9.3</span>Any failure or delay by the Company in
+exercising its rights under these Terms shall not constitute a waiver of
+such rights.</p>
+<p class="clause"><span class="cn">9.4</span>You must also comply with the terms of use of
+the App Store or Google Play from which you downloaded the PAE
+Application. Apple Inc. and Google LLC are not parties to these Terms
+and have no obligation to provide, maintain or support the PAE
+Application.</p>
+<p class="clause"><span class="cn">9.5</span>Additional terms for the PAE Application
+downloaded from the App Store</p>
+<p class="sub"><span class="sn">(a)</span>These Terms are concluded between you and the Company only, and
+not with Apple Inc. (“Apple”), and the Company is solely responsible for
+the PAE Application and its content.</p>
+<p class="sub"><span class="sn">(b)</span>The right of use under Clause 3.1 is limited to use on Apple
+products that you own or control, and as permitted by the Usage Rules
+set out in the App Store Terms of Service.</p>
+<p class="sub"><span class="sn">(c)</span>If the PAE Application fails to conform to any applicable
+warranty, you may notify Apple, and Apple will refund the purchase price
+of the application (if any) to you. To the maximum extent permitted by
+law, Apple has no other warranty obligation whatsoever with respect to
+the PAE Application.</p>
+<p class="sub"><span class="sn">(d)</span>The Company, not Apple, is responsible for addressing any claims
+by you or any third party relating to the PAE Application or your
+possession or use of it, including product liability claims, claims that
+the application fails to conform to any applicable legal or regulatory
+requirement, and claims arising under consumer protection, privacy or
+similar legislation.</p>
+<p class="sub"><span class="sn">(e)</span>If a third party claims that the PAE Application, or your
+possession and use of it, infringes that third party’s intellectual
+property rights, the Company, not Apple, is responsible for the
+investigation, defense, settlement and discharge of such claim.</p>
+<p class="sub"><span class="sn">(f)</span>You represent that you are not located in a country that is
+subject to a U.S. Government embargo or that has been designated by the
+U.S. Government as a terrorist-supporting country, and that you are not
+listed on any U.S. Government list of prohibited or restricted
+parties.</p>
+<p class="sub"><span class="sn">(g)</span>You must comply with applicable third-party agreements when using
+the PAE Application, such as your agreement with your internet or mobile
+network provider.</p>
+<p class="sub"><span class="sn">(h)</span>Any questions, complaints or claims regarding the PAE Application
+should be directed to the Company at the name, address and contact
+details specified in Clause 10.</p>
+<p class="sub"><span class="sn">(i)</span>You acknowledge and agree that Apple and Apple’s subsidiaries are
+third-party beneficiaries of these Terms, and that upon your acceptance
+of these Terms, Apple will have the right to enforce these Terms against
+you as a third-party beneficiary.</p>
+<p class="clause"><span class="cn">9.6</span>In the event that these Terms conflict or are
+inconsistent with an agreement made between the Company and the
+organization you belong to, that agreement shall prevail only to the
+extent of the conflict or inconsistency, and the other provisions of
+these Terms shall remain in full force and effect.</p>
+<h2 id="en-s10"><span class="hn">10</span>Contact Us</h2><p>If you have any questions about these Terms, please contact</p><div class="contact-box">
+<p>PATKOL ICE SOLUTIONS CO., LTD.</p>
+<p>129 Moo 3, Phet Kasem Road, Huai Rong Subdistrict, Khao Yoi District,
+Phetchaburi 76140, Thailand</p>
+<p>Email: <a href="mailto:pae@patkolicesolutions.com">pae@patkolicesolutions.com</a></p>
+<p>Phone: <a href="tel:+66837896978">+66 83 789 6978</a></p>
+</div>
+    <a class="top-link" href="#">↑ Back to top</a>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 <span data-lang="th">บริษัท พัฒน์กล ไอซ์ โซลูชั่นส์ จำกัด</span><span data-lang="en">PATKOL ICE SOLUTIONS CO., LTD.</span></p>
+    <p data-lang="th"><a href="./">ซัพพอร์ต</a> · <a href="terms.html">ข้อตกลงการใช้บริการ</a> · <a href="privacy.html">นโยบายความเป็นส่วนตัว</a></p>
+    <p data-lang="en"><a href="./">Support</a> · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, buttons=document.querySelectorAll('.langs button');
+  function setLang(l){
+    root.setAttribute('lang',l);
+    buttons.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-set')===l?'true':'false');});
+    try{localStorage.setItem('pae-support-lang',l);}catch(e){}
+  }
+  var saved=null; try{saved=localStorage.getItem('pae-support-lang');}catch(e){}
+  var q=new URLSearchParams(location.search).get('lang');
+  var init=(q==='th'||q==='en')?q:(saved==='th'||saved==='en')?saved:((navigator.language||'').toLowerCase().indexOf('th')===0?'th':'en');
+  setLang(init);
+  buttons.forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-set'));});});
+})();
+</script>
+</body>
+</html>
